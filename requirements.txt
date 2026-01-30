@@ -1,0 +1,6 @@
+# No external dependencies required!
+# This tool uses only Python standard library and git CLI
+# 
+# Minimum Requirements:
+# - Python 3.6+
+# - Git installed and available in PATH
